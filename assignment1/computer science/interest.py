@@ -1,0 +1,11 @@
+v1= input ('Starting amount of money: ')
+v1= float (v1)
+r1= input ('Interest rate per year: ')
+r1= float (r1)
+t1= input ('How many years: ')
+t1= float (t1)
+i2= (v1 * r1 * t1)
+b2= (v1 * (1 + r1) ** t1)
+print ('Total interest' ,i2,)
+print ('Total balance' ,b2,)
+     
