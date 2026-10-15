@@ -1,0 +1,7 @@
+cm= input ('Enter your height in cm: ')
+cm= float (cm)
+inch= (cm / 2.54)
+#print(inch)
+feet= (inch / 12)
+feet= int (feet)
+print('You are' , (feet), 'feet and' ,inch-feet*12, 'inches tall.')

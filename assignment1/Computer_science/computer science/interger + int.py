@@ -1,0 +1,6 @@
+number= input ('Enter an integer ')
+number= int (number)
+number2= input ('Enter a second integer ')
+number2= int (number2)
+newnumber= (number + number2)
+print('The sum of' ,number, 'and' ,number2, 'is' ,newnumber,) 

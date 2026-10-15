@@ -1,0 +1,6 @@
+lenght= input ('Enter the lenght of the rectangle: ')
+lenght= float(lenght)
+width= input ('Enter the width of the rectangle: ')
+width= float (width)
+per = (2 * lenght + 2 * width)
+print('The perimeter of the rectangle is ',per,)

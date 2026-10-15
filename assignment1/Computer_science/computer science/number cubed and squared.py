@@ -1,0 +1,5 @@
+num= input ('Enter number you want to cube and square: ')
+num= float(num)
+cu= (num*num)
+sq= (num*num*num)
+print ('Your number squared is' ,cu, ' and your number cubed is' ,sq,)
