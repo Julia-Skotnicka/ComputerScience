@@ -1,0 +1,5 @@
+text= input ("Enter a text: ")
+wordf= input("Enter a word to find: ")
+wordr= input("Enter a word to replace: ")
+replace= text.replace(wordf,wordr)
+print (replace)
